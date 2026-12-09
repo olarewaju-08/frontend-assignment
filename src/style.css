@@ -1,0 +1,155 @@
+/* General styling */
+
+body {
+    background-color: #faf7f2;
+    color: #2b2620;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+    }
+    
+    /* Header, Navigation and Footer */
+    
+    header, nav, footer {
+    text-align: center;
+    }
+    
+    /* Header */
+    
+    header {
+    padding: 2rem 1rem;
+    }
+    
+    header h1 {
+    margin-bottom: 0.5rem;
+    }
+    
+    header p {
+    color: #587365;
+    font-style: italic;
+    }
+    
+    /* Navigation */
+    
+    nav {
+    background-color: #2b2620;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+    }
+    
+    nav a {
+    color: #faf7f2;
+    text-decoration: none;
+    margin: 0 1.2rem;
+    }
+    
+    /* Main Content */
+    
+    main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+    }
+    
+    /* Section Headings */
+    
+    section h2 {
+    color: #587365;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #ddd5c7;
+    padding-bottom: 0.6rem;
+    margin-top: 2rem;
+    }
+    
+    /* About Section */
+    
+    figure {
+    text-align: center;
+    margin: 1.5rem 0;
+    }
+    
+    figure img {
+    width: 130px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #587365;
+    }
+    
+    figcaption {
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    margin-top: 0.8rem;
+    }
+    
+    .fun-fact {
+    background-color: #f0ece3;
+    border-left: 4px solid #587365;
+    padding: 1rem;
+    margin-top: 1rem;
+    }
+    
+    /* Experience Section */
+    
+    article {
+    background-color: #fff;
+    border: 1px solid #ddd5c7;
+    border-radius: 6px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    }
+    
+    article h3 {
+    margin-top: 0;
+    }
+    
+    time {
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    }
+    
+    /* Skills Section */
+    
+    ul {
+    padding-left: 1rem;
+    line-height: 1.6;
+    }
+    
+    /* Contact Section */
+    
+    #contact a {
+    color: #252c9b;
+    }
+    
+    /* Footer */
+    
+    footer {
+    border-top: 1px solid #ddd5c7;
+    padding: 2rem 1rem;
+    color: #999;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    }
+    
+    /* Responsive Design */
+    
+    @media (max-width: 600px) {
+    
+    main {
+        padding: 1.5rem 1rem;
+    }
+    
+    nav a {
+        margin: 0 0.4rem;
+        font-size: 0.85rem;
+    }
+    
+    header h1 {
+        font-size: 1.7rem;
+    }
+    
+    }
