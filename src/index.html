@@ -2,36 +2,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>My Portfolio</title>
 
-<link rel="stylesheet" href="style.css">
+<link href="./output.css" rel="stylesheet">
+
 <script src="./java.js"></script>
 
-</head><body><!-- Header -->
-<header>
-    <h1>Salihu Sikirullahi Olarewaju</h1>
-    <p>Frontend Engineer & enterprenure</p>
+</head>
+<body class="bg-slate-50 test-gray-800 font-sans"><!-- Header -->
+<header class="bg-slate-900 text-white text-center px-6 py-12">
+    <h1 class="text-3xl font-bold md:text-5xl text-white-600 mb-3">Salihu Sikirullahi Olarewaju</h1>
+    <p class="text-ig text-gray-300">Frontend Engineer & enterprenure</p>
 </header>
 
 <!-- Navigation -->
-<nav>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
+<nav class="bg-slate-800 flex flex-wrap justify-center gap-8 py-5">
+    <a href="#about" class="text-white hover:text-blue-400 transition">About</a>
+    <a href="#experience" class="text-white hover:text-blue-400 transition">Experience</a>
+    <a href="#skills" class="text-white hover:text-blue-400 transition">Skills</a>
+    <a href="#contact" class="text-white hover:text-blue-400 transition">Contact</a>
 </nav>
 
 <!-- Main Content -->
-<main>
+<main class="max-w-4xl mx-auto px-6 py-12 space-y-8 bg-slate-100">
 
     <!-- About Section -->
-    <section id="about">
+    <section id="about" class="bg-white p-6 md:p-8 rounded-xl shadow-md space-y-8">
 
-        <h2>About Me</h2>
+        <h2 class=" text-2xl font-bold text-slate-900 mb-4">About Me</h2>
 
         <figure>
-            <img src="./images/profile.jpg.jpg" alt="my profile's picture">
+            <img src="./images/profile.jpg.jpg" alt="my profile's picture" class="w-32 h-32 rounded-full object-cover mx-auto mb-4">
 
-            <figcaption>
-                Somewhere in ilorin, probably <i> coding</i>
+            <figcaption class="text-sm text-slate-500 text-center mt-2 italic">
+                Somewhere in Ilorin, probably coding
             </figcaption>
         </figure>
 
@@ -42,35 +44,35 @@
             
         </p>
 
-        <div class="fun-fact">
-            <strong>Fun fact:</strong>
+        <div class="mt-4 bg-blue-50 p-4 rounded-ig text-slate-700 border-blue-600 border-l-4">
+            <strong class="text-blue-700">Fun fact:</strong>
             I've use more time coding this year.
         </div>
 
     </section>
 
     <!-- Experience Section -->
-    <section id="experience">
+    <section id="experience" class="bg-white p-6 md:p-8 rounded-b-xl shadow-md space-y-8">
 
-        <h2>Experience</h2>
+        <h2 class="text-2xl font-bold text-slate-900 mb-6">Experience</h2>
 
-        <article>
-            <h3>moderator bevm bitcoin project </h3>
+        <article class="border-1-4 border-blue-600 pl-4 mb-6">
+            <h3 class="text-ig font-semibold text-slate-800">moderator bevm bitcoin project </h3>
 
-            <time>Jan 2023 — 2024</time>
+            <time class="block text-sm text-slate-500 mt-1">Jan 2023 — 2024</time>
 
-            <p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
                 handling customer complains and feedback .
 
             </p>
         </article>
 
         <article>
-            <h3>Frontend student —leading lingual </h3>
+            <h3 class="text-ig font-semibold text-slate-800">Frontend student —leading lingual </h3>
 
-            <time>sep — present 2026</time>
+            <time class="block text-sm text-slate-500 mt-1">sep — present 2026</time>
 
-            <p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
                 learning and practicing,
             commiting and handling error.
             </p>
@@ -79,9 +81,9 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills">
+    <section id="skills" class="bg-white p-6 md:p-8 rounded-xl shadow-md space-y-8">
 
-        <h2>Skills</h2>
+        <h2 class="text-2xl font-bold text-slate-900 mb-6">Skills</h2>
 
         <ul>
             <li>HTML5 & Semantic Markup</li>
@@ -93,20 +95,20 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact">
+    <section id="contact" class="bg-white p-6 md:p-8 rounded-xl shadow-md space-y-8">
 
-        <h2>Contact</h2>
+        <h2 class="text-2xl font-bold text-slate-900 mb-6">Contact</h2>
 
-        <p>
+        <p class="text-slate-600 mb-3">
             Email:
-            <a href="mailtosalihusikirullahiolarewaju@gmail.com">
+            <a href="mailto:salihusikirullahiolarewaju@gmail.com" class="text-blue-600 hover:underline">
                 salihusikirullahiolarewaju@gmail.com
             </a>
         </p>
 
         <p>
             Twitter:
-            <a href="#">@salihusikirull1</a>
+            <a href="https://x.com/Salihusikirull1" class="text-blue-600 hover:underline">salihusikirull1</a>
         </p>
 
     </section>
@@ -114,7 +116,7 @@
 </main>
 
 <!-- Footer -->
-<footer>
+<footer class="bg-slate-900 text-white text-center py-6 mt-8">
     <p>© salihu sikirullahi olarewaju. Built with semantic HTML.</p>
 </footer>
 
